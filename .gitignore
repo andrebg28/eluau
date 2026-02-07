@@ -1,0 +1,36 @@
+# ==========================================
+# Rust (.gitignore padrão)
+# ==========================================
+target/
+Cargo.lock
+**/*.rs.bk
+# Se for uma biblioteca, pode querer comitar o Cargo.lock.
+# Se for um binário, mantenha-o ignorado.
+
+# ==========================================
+# VS Code Extension (TypeScript/JS)
+# ==========================================
+node_modules/
+out/
+dist/
+*.vsix
+.vscode-test/
+# Arquivos de log de teste
+*.log
+
+# ==========================================
+# Configurações de IDE / Sistema
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Ferramentas de Build/CI
+# ==========================================
+# .parcel-cache/
+# .eslintcache

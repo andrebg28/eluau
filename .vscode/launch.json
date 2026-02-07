@@ -1,0 +1,48 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug eLuau CLI",
+      "cargo": {
+        "args": [
+          "build",
+          "--package",
+          "eluau-cli"
+        ],
+        "filter": {
+          "name": "eluau-cli",
+          "kind": "bin"
+        }
+      },
+      "args": [
+        "test",
+        "caminho/do/script.luau"
+      ],
+      "cwd": "${workspaceFolder:eluau-cli}"
+    },
+    {
+      "name": "Debug eLuau Extension",
+      "type": "extensionHost",
+      "request": "launch",
+      "runtimeExecutable": "${execPath}",
+      "args": [
+        "--extensionDevelopmentPath=${workspaceFolder:eluau-extension}"
+      ],
+      "outFiles": [
+        "${workspaceFolder:eluau-extension}/out/**/*.js"
+      ],
+      "preLaunchTask": "npm-watch"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Debug Full System",
+      "configurations": [
+        "Debug eLuau CLI",
+        "Debug eLuau Extension"
+      ]
+    }
+  ]
+}

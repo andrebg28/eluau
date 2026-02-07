@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "eluau-cli"
+		},
+		{
+			"path": "eluau-extension"
+		}
+	],
+	"settings": {
+		"rust-analyzer.linkedProjects": [
+			"./eluau-cli/Cargo.toml"
+		]
+	}
+}
